@@ -68,7 +68,7 @@
               <p class="timeline-subtitle">기계공학 박사과정</p>
               <p class="timeline-detail">GPA: <strong>4.04 / 4.3</strong></p>
               <p class="timeline-detail">지도교수: 윤병동 교수</p>
-              <p class="timeline-detail"><em>학위논문: "고주파수 신호 기반 제조 설비 파운데이션 모델의 데이터 드리프트 관리 기술 개발" (예정)</em></p>
+              <p class="timeline-detail"><em>학위논문: "도메인 지식 기반 제조 파운데이션 모델과 데이터 드리프트 관리를 통합한 예지보전 프레임워크" (예정)</em></p>
             </div>
           </div>
           <div class="timeline-item fade-in" data-delay="1">
@@ -128,24 +128,24 @@
         <h2 class="section-title fade-in">연구 프로젝트</h2>
         <div class="timeline">
           <div class="timeline-item fade-in">
-            <div class="timeline-date">2025.07 – 현재</div>
+            <div class="timeline-date">2024.07 – 현재</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">설계 플랫폼을 활용한 PBV 개발 및 실증</h3>
+              <p class="timeline-subtitle">한국산업기술평가관리원 (KEIT)</p>
+            </div>
+          </div>
+          <div class="timeline-item fade-in" data-delay="1">
+            <div class="timeline-date">2025.07 – 2026.08</div>
             <div class="timeline-content">
               <h3 class="timeline-title">제조 파운데이션 모델 핵심 기술 개발</h3>
               <p class="timeline-subtitle">한국산업기술평가관리원 (KEIT)</p>
             </div>
           </div>
-          <div class="timeline-item fade-in" data-delay="1">
-            <div class="timeline-date">2024.09 – 현재</div>
+          <div class="timeline-item fade-in" data-delay="2">
+            <div class="timeline-date">2024.09 – 2026.08</div>
             <div class="timeline-content">
               <h3 class="timeline-title">도메인 지식 내재화 AI 기반 데이터 드리프트 관리</h3>
-              <p class="timeline-subtitle">한국연구재단 (NRF) · 주요 연구자</p>
-            </div>
-          </div>
-          <div class="timeline-item fade-in" data-delay="2">
-            <div class="timeline-date">2024.07 – 현재</div>
-            <div class="timeline-content">
-              <h3 class="timeline-title">설계 플랫폼을 활용한 PBV 개발 및 실증</h3>
-              <p class="timeline-subtitle">한국산업기술평가관리원 (KEIT)</p>
+              <p class="timeline-subtitle">한국연구재단 (NRF) · 연구책임자 (PI)</p>
             </div>
           </div>
           <div class="timeline-item fade-in" data-delay="3">
@@ -181,6 +181,16 @@
       <div class="container">
         <h2 class="section-title fade-in">투고 및 준비중</h2>
         <div id="submittedList" class="pub-list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Conference Proceedings -->
+    <section class="cv-section">
+      <div class="container">
+        <h2 class="section-title fade-in">AI 학회 발표</h2>
+        <div id="aiConferenceList" class="pub-list">
           <!-- Rendered by JS -->
         </div>
       </div>
@@ -262,6 +272,11 @@
         const data = await loadJSON('../data/publications.json');
         renderPublications('journalList', { journals: data.journals });
         renderPublications('conferenceList', { conferences: data.conferences });
+
+        // AI Conferences
+        if (data.aiConferences && data.aiConferences.length) {
+          renderPublications('aiConferenceList', { conferences: data.aiConferences });
+        }
 
         // Submitted & In Preparation
         if (data.submitted && data.submitted.length) {

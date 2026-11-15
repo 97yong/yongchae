@@ -4,7 +4,7 @@
       "id": "J1",
       "title": "Physics-guided deep ensemble learning for the remaining useful life prediction of machine tools using kernel density estimation",
       "authors": "Kim, Y.C., Kim, B., Kim, M., Lee, S.K., Jung, J.H., & Youn, B.D.",
-      "year": "Online Published",
+      "year": "2026.05",
       "venue": "International Journal of Precision Engineering and Manufacturing-Green Technology",
       "index": "SCIE",
       "impactFactor": 6.6,
@@ -136,6 +136,28 @@
   "submitted": [
     {
       "id": "J12",
+      "title": "TSFM: A Temporal-Aware Spectrogram Foundation Model for Transferable Fault Diagnosis of Rotating Machinery Using Vibration Signals",
+      "authors": "Chae, M., Kim, Y.C., Lee, S.K., Kim, J., Kang, J., Lim, U., Choi, J., Park, J., Park, C.H., Ha, J.M., & Youn, B.D.",
+      "year": "Under Revision",
+      "venue": "Advanced Engineering Informatics",
+      "index": "SCIE",
+      "impactFactor": 11.5,
+      "rank": "2.0%",
+      "firstAuthor": false
+    },
+    {
+      "id": "J13",
+      "title": "FIKS: Frequency-Informed Kurtosis Sensitivity for Anomaly Detection in Rotating Machinery—From a Bearing Benchmark to Printer Fuser Systems",
+      "authors": "Kim, M., Kim, Y.C., Kim, J., Jung, J.H., & Youn, B.D.",
+      "year": "Under Revision",
+      "venue": "Journal of Computational Design and Engineering",
+      "index": "SCIE",
+      "impactFactor": 6.8,
+      "rank": "5.9%",
+      "firstAuthor": false
+    },
+    {
+      "id": "J14",
       "title": "Physics-aware Continuously Indexed Domain Adaptation for Rotating Machinery Fault Diagnosis",
       "authors": "Kim, Y.C., Kim, J., Park, M., Lim, U., Jung, J.H., & Youn, B.D.",
       "year": "Under Review",
@@ -146,11 +168,70 @@
       "firstAuthor": true
     },
     {
-      "id": "J13",
+      "id": "J15",
       "title": "Guide-Flow: Hierarchical Prototype Guidance Flow-Matching for Target Sound Extraction",
       "authors": "Kim, J., Kim, Y.C., Park, M., Lim, U., Jung, J.H., & Youn, B.D.",
+      "year": "Under Review",
+      "venue": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+      "index": "SCIE",
+      "impactFactor": 6.6,
+      "rank": "9.0%",
+      "firstAuthor": false
+    },
+    {
+      "id": "J16",
+      "title": "Class-Aware Target Sound Extraction for Industrial Acoustic Monitoring Under Environmental Noise",
+      "authors": "Park, M., Kim, T., Kim, Y.C., Kim, J., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "Under Review",
+      "venue": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+      "index": "SCIE",
+      "impactFactor": 6.6,
+      "rank": "9.0%",
+      "firstAuthor": false
+    },
+    {
+      "id": "J17",
+      "title": "Simulation-Pretrained Physical State Estimation for Data Drift Monitoring in Rolling Element Bearing Under Varying Speeds",
+      "authors": "Kim, Y.C., Kim, J., Park, M., Lim, U., Choi, J., Jung, J.H., & Youn, B.D.",
       "year": "In Preparation",
-      "venue": "",
+      "venue": "Advanced Engineering Informatics",
+      "index": "SCIE",
+      "impactFactor": 11.5,
+      "rank": "2.0%",
+      "firstAuthor": true
+    },
+    {
+      "id": "J18",
+      "title": "DIVE: Demodulated Invariant View Embeddings for Cross-Machine Self-Supervised Bearing Fault Diagnosis",
+      "authors": "Kim, J., Kim, Y.C., Lim, U., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "In Preparation",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "firstAuthor": false
+    },
+    {
+      "id": "J19",
+      "title": "BAPE: Boundary-Aware Prompt Expansion for Continual Learning in Bearing Fault Diagnosis",
+      "authors": "Lim, U., Kim, Y.C., Kim, J., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "In Preparation",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "firstAuthor": false
+    }
+  ],
+  "aiConferences": [
+    {
+      "id": "ACP1",
+      "title": "Do Time Series Need Words? Encoding Numeric Context for Time Series Foundation Models",
+      "authors": "Choi, J., Kim, Y.C., Kim, J., Lim, U., Park, M., Jeong, U., Jung, J.H., & Youn, B.D.",
+      "year": "Accepted",
+      "venue": "NeurIPS 2026 Workshop: Foundation Models for Temporal Systems From Forecasting to World Modeling",
+      "firstAuthor": false
+    },
+    {
+      "id": "ACP2",
+      "title": "Diagnosing Data Needs in Synthetic-Prior Time-Series Foundation Models",
+      "authors": "Kim, J., Kim, Y.C., Park, M., Lim, U., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "Accepted",
+      "venue": "NeurIPS 2026 Workshop: Foundation Models for Temporal Systems From Forecasting to World Modeling",
       "firstAuthor": false
     }
   ],
@@ -228,6 +309,15 @@
       "year": "2025.08",
       "venue": "ASME IDETC-CIE 2025",
       "location": "Anaheim, California, USA",
+      "firstAuthor": false
+    },
+    {
+      "id": "ICP9",
+      "title": "Two-Stage Target Acoustic Signal Extraction for Equipment Condition Monitoring in Interference Environments",
+      "authors": "Kim, J., Kim, Y.C., Baek, J., Lee, J., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "ASME IMECE 2026",
+      "location": "Vancouver, Canada",
       "firstAuthor": false
     }
   ],
@@ -509,6 +599,60 @@
       "year": "2026.06",
       "venue": "PHM Korea 2026",
       "location": "Busan, Korea",
+      "firstAuthor": false
+    },
+    {
+      "id": "DCP32",
+      "title": "Domain Adaptation for Rotating Machinery Fault Diagnosis Considering Continuous Variations in Operating Conditions",
+      "authors": "Kim, Y.C., Kim, J., Park, M., Lim, U., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
+      "firstAuthor": true
+    },
+    {
+      "id": "DCP33",
+      "title": "Assessing Transferability of Rotating Machinery Foundation Models to Unseen Industrial Data",
+      "authors": "Chae, M., Kim, Y.C., Lee, S.K., Kim, J., Kang, J., Lim, U., Choi, J., Park, J., Park, C.H., Ha, J.M., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
+      "firstAuthor": false
+    },
+    {
+      "id": "DCP34",
+      "title": "Continual Adaptation of a Pretrained Model for Cross-Machine Fault Diagnosis",
+      "authors": "Lim, U., Kim, Y.C., Kim, J., Park, M., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
+      "firstAuthor": false
+    },
+    {
+      "id": "DCP35",
+      "title": "Performance Comparison of Content and Representation Methods for Time-Series Side Information in Manufacturing Foundation Models",
+      "authors": "Choi, J., Kim, Y.C., Kim, J., Park, M., Jeong, U., Lim, U., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
+      "firstAuthor": false
+    },
+    {
+      "id": "DCP36",
+      "title": "Bearing Target Sound Extraction using State-aware Dual-axis Attention",
+      "authors": "Park, M., Kim, T., Kim, Y.C., Kim, J., Lim, U., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
+      "firstAuthor": false
+    },
+    {
+      "id": "DCP37",
+      "title": "Selective dyno-to-vehicle transposition of in-wheel motor NVH responses based on target-response identifiability",
+      "authors": "Jeong, U., Kim, Y.C., Kim, J., Park, M., Lim, U., Choi, J., Jung, J.H., & Youn, B.D.",
+      "year": "2026.11",
+      "venue": "KSME 2026 Annual Meeting",
+      "location": "Jeju, Korea",
       "firstAuthor": false
     }
   ],

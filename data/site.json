@@ -23,7 +23,7 @@
       "period": "2022.03 – Present",
       "gpa": "4.04 / 4.3",
       "adviser": "Dr. Byeng Dong Youn",
-      "dissertation": "Development of Data Drift Management for Manufacturing Equipment Foundation Models based on High-Frequency Signals (Expected)"
+      "dissertation": "A Predictive Maintenance Framework Integrating Domain-Knowledge-Guided Manufacturing Foundation Models and Data Drift Management (Expected)"
     },
     {
       "degree": "B.S. in Mechanical Engineering",
@@ -63,20 +63,20 @@
   ],
   "projects": [
     {
+      "title": "Development and Demonstration of PBV using Design Platforms",
+      "funder": "KEIT",
+      "period": "2024.07 – Present"
+    },
+    {
       "title": "Development of Core Technologies for Manufacturing Foundation Models",
       "funder": "KEIT",
-      "period": "2025.07 – Present"
+      "period": "2025.07 – 2026.08"
     },
     {
       "title": "Domain Knowledge Embedded AI-Based Data Drift Management",
       "funder": "NRF",
-      "period": "2024.09 – Present",
+      "period": "2024.09 – 2026.08",
       "note": "PI"
-    },
-    {
-      "title": "Development and Demonstration of PBV using Design Platforms",
-      "funder": "KEIT",
-      "period": "2024.07 – Present"
     },
     {
       "title": "Development of Deep Learning Framework",

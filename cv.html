@@ -68,7 +68,7 @@
               <p class="timeline-subtitle">Ph.D. in Mechanical Engineering</p>
               <p class="timeline-detail">GPA: <strong>4.04 / 4.3</strong></p>
               <p class="timeline-detail">Adviser: Dr. Byeng Dong Youn</p>
-              <p class="timeline-detail"><em>Dissertation: "Development of Data Drift Management for Manufacturing Equipment Foundation Models based on High-Frequency Signals" (Expected)</em></p>
+              <p class="timeline-detail"><em>Dissertation: "A Predictive Maintenance Framework Integrating Domain-Knowledge-Guided Manufacturing Foundation Models and Data Drift Management" (Expected)</em></p>
             </div>
           </div>
           <div class="timeline-item fade-in" data-delay="1">
@@ -128,24 +128,24 @@
         <h2 class="section-title fade-in">Research Projects</h2>
         <div class="timeline">
           <div class="timeline-item fade-in">
-            <div class="timeline-date">2025.07 – Present</div>
+            <div class="timeline-date">2024.07 – Present</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Development and Demonstration of PBV using Design Platforms</h3>
+              <p class="timeline-subtitle">Korea Evaluation Institute of Industrial Technology (KEIT)</p>
+            </div>
+          </div>
+          <div class="timeline-item fade-in" data-delay="1">
+            <div class="timeline-date">2025.07 – 2026.08</div>
             <div class="timeline-content">
               <h3 class="timeline-title">Development of Core Technologies for Manufacturing Foundation Models</h3>
               <p class="timeline-subtitle">Korea Evaluation Institute of Industrial Technology (KEIT)</p>
             </div>
           </div>
-          <div class="timeline-item fade-in" data-delay="1">
-            <div class="timeline-date">2024.09 – Present</div>
+          <div class="timeline-item fade-in" data-delay="2">
+            <div class="timeline-date">2024.09 – 2026.08</div>
             <div class="timeline-content">
               <h3 class="timeline-title">Domain Knowledge Embedded AI-Based Data Drift Management</h3>
               <p class="timeline-subtitle">National Research Foundation of Korea (NRF) · Principal Investigator</p>
-            </div>
-          </div>
-          <div class="timeline-item fade-in" data-delay="2">
-            <div class="timeline-date">2024.07 – Present</div>
-            <div class="timeline-content">
-              <h3 class="timeline-title">Development and Demonstration of PBV using Design Platforms</h3>
-              <p class="timeline-subtitle">Korea Evaluation Institute of Industrial Technology (KEIT)</p>
             </div>
           </div>
           <div class="timeline-item fade-in" data-delay="3">
@@ -181,6 +181,16 @@
       <div class="container">
         <h2 class="section-title fade-in">Submitted &amp; In Preparation</h2>
         <div id="submittedList" class="pub-list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Conference Proceedings -->
+    <section class="cv-section">
+      <div class="container">
+        <h2 class="section-title fade-in">AI Conference Proceedings</h2>
+        <div id="aiConferenceList" class="pub-list">
           <!-- Rendered by JS -->
         </div>
       </div>
@@ -262,6 +272,11 @@
         const data = await loadJSON('data/publications.json');
         renderPublications('journalList', { journals: data.journals });
         renderPublications('conferenceList', { conferences: data.conferences });
+
+        // AI Conferences
+        if (data.aiConferences && data.aiConferences.length) {
+          renderPublications('aiConferenceList', { conferences: data.aiConferences });
+        }
 
         // Submitted & In Preparation
         if (data.submitted && data.submitted.length) {
